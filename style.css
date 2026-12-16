@@ -1,16 +1,22 @@
 .login{
   font-family:Arial;
-  font-size:3px;
+  font-size:20px;
   background-color:black;
-  font-color:white;
   text-align:center;
-  padding:20px;
-  width:250px;
+  color: blue;
+  padding:25px;
+  width:300px;
+}
+h2{
+    text-align: center;
 }
 body{
-  background-color:green;
+  background-color:white;
   font-family:Arial;
-  text-align:center;
+  align-items:center;
+  justify-content: center;
+  display:flex;
+  height:100vh;
 }
 button{
   background-color:blue;
